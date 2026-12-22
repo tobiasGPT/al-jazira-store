@@ -57,7 +57,7 @@
     'fx.tbl.pts':          { en: 'PTS',                          ar: 'نقاط' },
     'fx.tbl.form':         { en: 'Form',                         ar: 'الأداء' },
     'announcement.line':   { en: 'Free Shipping Across the UAE',           ar: 'توصيل مجاني في الإمارات' },
-    'announcement.line2':  { en: 'Official Al Jazira Club Store',          ar: 'المتجر الرسمي لنادي الجزيرة' },
+    'announcement.line2':  { en: 'Concept, not affiliated with the club', ar: 'تصميم تصوّري غير تابع للنادي' },
     'announcement.line3':  { en: '25/26 Season Kit Out Now',               ar: 'طقم موسم 25/26 متوفر الآن' },
     'announcement.check':  { en: 'Secure Checkout Prototype',              ar: 'صفحة دفع نموذجية آمنة' },
     'announcement.ship':   { en: 'Free Shipping Over AED 150',             ar: 'توصيل مجاني فوق 150 درهم' },
